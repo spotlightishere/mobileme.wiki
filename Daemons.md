@@ -9,10 +9,10 @@ Many components are involved:
    - When set to string `DMDebugLogging`, a lot of useful information regarding requests is logged.
    - This is checked within ISSupport.framework.
  - The key `LoggingLevel` in `com.apple.DotMacSync`:
-  - It can be set to several strings:
-    - `error` (default)
-    - `warn`
-    - `info`
-    - `debug`
-    - `verbose`
-  - This is via `DotMacSyncManager.framework`.
+   - It can be set to several strings:
+     - `error` (default)
+     - `warn`
+     - `info`
+     - `debug`
+     - `verbose`
+   - This is via `DotMacSyncManager.framework`.
