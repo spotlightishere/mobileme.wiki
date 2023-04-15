@@ -3,7 +3,7 @@ Much of MobileMe's functionality relies on WebDAV - for example, iDisk, or sync 
 There appear to be many instances where Apple added their own extensions to the protocol.
 
 ## Custom WebDAV Methods
-Custom WebDAV methods are all prefixed with `DM`. When using these non-standard methods, the header `X-Webdav-Method` is included, and its method is instead set to `POST`.
+Custom WebDAV methods are all prefixed with `DM`. The header `X-Webdav-Method` is included when utilizing non-standard methods, and its HTTP method is instead set to `POST`.
 
  - `DMMKPATH`
  - `DMOVERLAY`
